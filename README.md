@@ -8,7 +8,7 @@
 
 - Johan Alexis Velasco Medina
 - Dailer Andrés Silva Mayorga
-
+- Laura Juliana Villafane Lopez
 ---
 
 ## 📱 Descripción del proyecto
